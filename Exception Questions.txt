@@ -1,0 +1,8 @@
+1) Does Double class parseDouble() have a checked or unchecked exception? Why?
+
+The Double class parseDouble() has a unchecked exception because the compiler doesn't require me to handle it; for example, if the parameter given to the class is a string, it has a unchecked exception, because it is a programming error. 
+
+2) Does Scanner class constructor, public Scanner(File source) have a checked or unchecked
+exception? Why?
+
+This has a checked exception because the file being read cannot be missing. When a checked exception is thrown, then the compiler tells me to handle it (This actually happened to me while running the main program because I forgot to download the SalesData.txt file :)).
